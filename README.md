@@ -1,5 +1,5 @@
 # SM-S901E-KernelSu-Next-SUSFS
-uh basically this has the boot.img for the kernel and you just flash it and it works
+Custom 5.10.226 KernelSU-Next v3.4.2 + SUSFS v2.4.0 kernel patch and prebuilt boot.img for Samsung Galaxy S22 SM-S901E on One UI 7 / Android 15
 
 
 # Samsung Galaxy S22 (SM-S901E) Kernel — KernelSU-Next v3.4.2 + SUSFS v2.4.0
