@@ -33,3 +33,4 @@ Custom GKI `5.10.226` kernel for the **Samsung Galaxy S22 (`SM-S901E`, Snapdrago
 - **pershoot** & **rifsxd** for KernelSU-Next
 - **simonpunk** for SUSFS (`susfs4ksu`)
 - **Samsung Open Source** for the `SM-S901E` kernel source
+Notes: The Tar file has a disabled vbmeta and the ksunext boot.img and the kernelsu next app manager for UAPI7
